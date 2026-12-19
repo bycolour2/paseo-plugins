@@ -1,0 +1,14 @@
+{
+  "id": "better-composer",
+  "name": "Better composer",
+  "description": "Quote parts of agent replies with a comment, and write Markdown in the composer with live formatting and list continuation.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/screenshots/cite-a-reply.png",
+    "assets/screenshots/composer-markdown-preview.png",
+    "assets/screenshots/settings.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.19.1"
+  }
+}
