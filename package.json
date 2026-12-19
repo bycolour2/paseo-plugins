@@ -1,0 +1,11 @@
+{
+  "name": "paseo-plugins",
+  "private": true,
+  "description": "A collection of Paseo plugins.",
+  "workspaces": [
+    "plugins/*"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
