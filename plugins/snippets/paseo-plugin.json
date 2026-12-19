@@ -1,0 +1,13 @@
+{
+  "id": "snippets",
+  "name": "Snippets",
+  "description": "Prepared snippets as pills above the composer: insert or send them in one tap.",
+  "icon": "assets/icon.png",
+  "requirements": {
+    "paseo": ">=0.20.2"
+  },
+  "media": [
+    "assets/screenshots/menu.png",
+    "assets/screenshots/settings.png"
+  ]
+}
